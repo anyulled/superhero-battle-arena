@@ -484,7 +484,7 @@ jobs:
           fail: true
 
       - name: Vale Linter
-        uses: errata-ai/vale-action@518a9136acc6e6668ce7c00d367051e0941e87ff
+        uses: errata-ai/vale-action@c8d0903ea2284a85b26b152d5527817dab41f796
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
